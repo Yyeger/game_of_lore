@@ -10,13 +10,13 @@ and crossbreeds new species when allied neighbors meet.
 
 - Elixir 1.19 / OTP 27
 - [Ollama](https://ollama.com) running locally on `:11434`
-- A small instruct model pulled, e.g. `ollama pull qwen2.5:1.5b`
+- A small instruct model pulled, e.g. `ollama pull qwen3.5:2b`
 
 ## Run
 
 ```bash
 mix deps.get
-OLLAMA_MODEL=qwen2.5:1.5b iex -S mix
+OLLAMA_MODEL=qwen3.5:2b iex -S mix
 ```
 
 The grid renders in your terminal. Chronicle lines appear every ~8s in grey;
