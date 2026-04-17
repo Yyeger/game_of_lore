@@ -4,6 +4,8 @@ A multi-species Game of Life with an LLM historian and LLM-driven species evolut
 Classical B/S rules run the simulation at speed; a local Ollama model narrates events
 and crossbreeds new species when allied neighbors meet.
 
+![LifeAi running in the terminal](<Pasted image.png>)
+
 ## Requirements
 
 - Elixir 1.19 / OTP 27
