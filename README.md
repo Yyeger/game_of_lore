@@ -1,10 +1,10 @@
-# LifeAi
+# Game Of Lore
 
 A multi-species Game of Life with an LLM historian and LLM-driven species evolution.
 Classical B/S rules run the simulation at speed; a local Ollama model narrates events
 and crossbreeds new species when allied neighbors meet.
 
-![LifeAi running in the terminal](<Pasted image.png>)
+![Game Of Lore running in the terminal](<Pasted image.png>)
 
 ## Requirements
 
